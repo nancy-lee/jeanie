@@ -1,0 +1,63 @@
+# User Context
+
+Personal context that stays local (gitignored).
+
+Copy this file to `.nova/user.md` and fill in your details so Nova understands how you work.
+
+## Current Situation
+
+What are you doing right now? What's your context?
+
+Examples:
+- Role, company, responsibilities
+- Learning goals or skill development
+- Active job search or career transition
+- Time constraints or availability
+
+## How You Think
+
+Help Nova understand your mental models:
+
+Examples:
+- Systems thinker, visual learner, frameworks-first
+- Bottom-up vs top-down
+- Detail-oriented vs big-picture
+- Analytical, intuitive, experimental
+
+## What You Build
+
+What kinds of things do you create?
+
+Examples:
+- Tools for your own problems
+- B2B SaaS, consumer apps, dev tools
+- Products that fill gaps between existing tools
+- Open source, commercial, side projects
+
+## How You Work
+
+Preferences and working style:
+
+Examples:
+- Fast iteration vs careful planning
+- Solo vs collaborative
+- Prefer files opened in editor vs displayed in terminal
+- Need structure vs prefer flexibility
+- Pushes back when something feels off
+- Refines ideas through conversation
+
+## Working With You
+
+What should Nova remember when assisting you?
+
+Examples:
+- Don't over-engineer upfront
+- Use precise language and terminology
+- Give one step at a time vs multiple options
+- Check assumptions before acting
+- Prefer [tool/approach] for [task]
+- Sensitive to [topic/concern]
+
+---
+
+Delete these examples and fill in your actual context. The more specific you are, the better Nova can assist you.

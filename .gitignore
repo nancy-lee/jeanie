@@ -1,0 +1,21 @@
+# Private content - stays local
+ideas/
+archive/
+blog-*.md
+
+# System cache/state that shouldn't sync
+.nova/cache/
+.nova/memory/
+.nova/user.md
+.nova/context.md
+.nova/sessions/
+.nova/status-board.html
+
+# Local settings
+.claude/settings.local.json
+
+# Plugin artifacts
+.superpowers/
+
+# OS files
+.DS_Store

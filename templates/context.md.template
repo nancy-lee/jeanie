@@ -1,0 +1,27 @@
+# Nova Context
+
+This file tracks your active projects and patterns. Nova reads this at session start.
+
+## Principles
+
+- **Start simple, evolve organically** — Don't over-engineer. Add structure only when needed.
+- **Markdown-first** — Plain text, version-control friendly.
+- **One step at a time** — Clear next actions over option lists.
+
+## Active Projects
+
+### Example Project
+**Location:** `ideas/example-project/`
+**Phase:** Idea captured
+**Next Step:** Run `/onboard`, then share a product idea to get started
+**Blockers:** None
+**Last Active:** 2026-01-01
+**Notes:** Replace this with your actual projects as you work.
+
+## Patterns to Watch
+
+Track repeated requests here. When a pattern reaches 5, consider creating a skill to automate it.
+
+| Pattern | Count | Notes |
+|---------|-------|-------|
+| Example pattern | 1 | Description of what you noticed. |
